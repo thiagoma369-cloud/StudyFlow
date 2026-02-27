@@ -1,0 +1,109 @@
+/* Lista */
+ul {
+  list-style: none;
+  margin-top: 1rem;
+  padding: 0;
+}
+
+/* Cada tarefa como card */
+li {
+  background: #334155;
+  padding: 1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+li:hover {
+  transform: translateY(-3px);
+  background: #3b4a63;
+}
+
+/* Texto da tarefa */
+span {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f1f5f9;
+  word-break: break-word;
+}
+
+/* Container dos botões */
+li div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Estilo base de botão */
+button {
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+  color: white;
+}
+
+/* Concluir */
+.btn-success {
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+.btn-success:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Editar */
+.btn-secondary {
+  background: linear-gradient(90deg, #6366f1, #38bdf8);
+}
+
+.btn-secondary:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Excluir */
+.btn-danger {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+}
+
+.btn-danger:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Botão salvar edição */
+.btn-save {
+  background: linear-gradient(90deg, #10b981, #059669);
+  color: #ffffff;
+}
+
+.btn-save:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+}
+
+/* Campo de edição */
+input[type="text"] {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #1e293b;
+  color: #f1f5f9;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+input[type="text"]:focus {
+  box-shadow: 0 0 0 2px #6366f1;
+}
+

@@ -1,0 +1,34 @@
+/* Container dos filtros */
+.filtros {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+/* Botões base */
+.filtros button {
+  padding: 0.5rem 0.9rem;
+  border-radius: 20px;
+  border: none;
+  background-color: #334155;
+  color: #cbd5e1;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Hover */
+.filtros button:hover {
+  background-color: #475569;
+  transform: translateY(-2px);
+}
+
+/* Botão ativo */
+.filtros button.ativo {
+  background: linear-gradient(90deg, #6366f1, #38bdf8);
+  color: white;
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4);
+}
